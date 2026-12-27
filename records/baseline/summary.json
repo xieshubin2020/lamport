@@ -1,0 +1,110 @@
+{
+  "errors": [],
+  "identical_results": 11096,
+  "mismatches_or_missing": [],
+  "requested": 11096,
+  "sha256": {
+    "base": "e4017b7046a93c62f2ecdfbe1b3f0f005c9905db1a65d294b4a50227940640dc",
+    "candidate": "e4017b7046a93c62f2ecdfbe1b3f0f005c9905db1a65d294b4a50227940640dc",
+    "cases": "e98bbc46b5af05d9f51bc33dd379bb2eec9b6d3e9ada6a989748bc95246eee18",
+    "shadow-hal": "6cb9244fbba1769d244f34cd70f3be82953520d1c2a7c9272ebd9e6d5b47f13f"
+  },
+  "shadow_checks": {
+    "cut-same": 511,
+    "lower-infeasible": 801,
+    "omitted-infeasible": 8330
+  },
+  "summary": {
+    "all": {
+      "matched": 11096,
+      "none": 4352,
+      "plan": 6744,
+      "unpruned": 258,
+      "with_ties": 2184
+    },
+    "engine": {
+      "matched": 5548,
+      "none": 2177,
+      "plan": 3371,
+      "unpruned": 129,
+      "with_ties": 797
+    },
+    "engine-even": {
+      "matched": 1755,
+      "none": 625,
+      "plan": 1130,
+      "with_ties": 259
+    },
+    "engine-exact": {
+      "matched": 24,
+      "plan": 24,
+      "with_ties": 7
+    },
+    "engine-rebalance": {
+      "matched": 1755,
+      "none": 625,
+      "plan": 1130,
+      "with_ties": 265
+    },
+    "engine-sample": {
+      "matched": 256,
+      "none": 128,
+      "plan": 128,
+      "unpruned": 129,
+      "with_ties": 37
+    },
+    "engine-scale": {
+      "matched": 3,
+      "plan": 3,
+      "with_ties": 3
+    },
+    "engine-ttft": {
+      "matched": 1755,
+      "none": 799,
+      "plan": 956,
+      "with_ties": 226
+    },
+    "hal": {
+      "matched": 5548,
+      "none": 2175,
+      "plan": 3373,
+      "unpruned": 129,
+      "with_ties": 1387
+    },
+    "hal-even": {
+      "matched": 1755,
+      "none": 625,
+      "plan": 1130,
+      "with_ties": 460
+    },
+    "hal-exact": {
+      "matched": 24,
+      "plan": 24,
+      "with_ties": 9
+    },
+    "hal-rebalance": {
+      "matched": 1755,
+      "none": 625,
+      "plan": 1130,
+      "with_ties": 465
+    },
+    "hal-sample": {
+      "matched": 256,
+      "none": 128,
+      "plan": 128,
+      "unpruned": 129,
+      "with_ties": 39
+    },
+    "hal-scale": {
+      "matched": 3,
+      "plan": 3,
+      "with_ties": 3
+    },
+    "hal-ttft": {
+      "matched": 1755,
+      "none": 797,
+      "plan": 958,
+      "with_ties": 411
+    }
+  }
+}

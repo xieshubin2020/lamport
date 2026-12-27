@@ -1,0 +1,30 @@
+{
+  "errors": [],
+  "identical_results": 6083,
+  "requested": 6083,
+  "sha256": {
+    "A": "6c59b8d5015a509deea87cbdde7eb48fb355e3201a5a45654e39a5eaa109443e",
+    "B": "6c59b8d5015a509deea87cbdde7eb48fb355e3201a5a45654e39a5eaa109443e",
+    "cases": "2b7d97f42ad0eb1bb96a1a7398e8617f2fa96416a95ecefd219a11f571a173b3"
+  },
+  "summary": {
+    "all": {
+      "matched": 6083,
+      "none": 2340,
+      "plan": 3743,
+      "ties": 1460
+    },
+    "engine": {
+      "matched": 400,
+      "none": 101,
+      "plan": 299,
+      "ties": 76
+    },
+    "hal": {
+      "matched": 5683,
+      "none": 2239,
+      "plan": 3444,
+      "ties": 1384
+    }
+  }
+}

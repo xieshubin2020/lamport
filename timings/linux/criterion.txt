@@ -1,0 +1,64 @@
+cpu-1 01-A
+test search/dense-405b-h100x64 ... bench:   9,037,579 ns/iter (+/- 145,666)
+test search/dense-405b-sn40l-64 ... bench:  47,852,888 ns/iter (+/- 458,736)
+test search/moe-1t-h100x1024 ... bench:   9,152,112 ns/iter (+/- 81,016)
+cpu-1 02-B
+test search/dense-405b-h100x64 ... bench:   6,922,687 ns/iter (+/- 49,587)
+test search/dense-405b-sn40l-64 ... bench:  40,113,059 ns/iter (+/- 481,470)
+test search/moe-1t-h100x1024 ... bench:   3,939,927 ns/iter (+/- 25,626)
+cpu-1 03-B
+test search/dense-405b-h100x64 ... bench:   6,933,852 ns/iter (+/- 121,507)
+test search/dense-405b-sn40l-64 ... bench:  40,432,614 ns/iter (+/- 451,871)
+test search/moe-1t-h100x1024 ... bench:   3,938,461 ns/iter (+/- 51,275)
+cpu-1 04-A
+test search/dense-405b-h100x64 ... bench:   9,100,996 ns/iter (+/- 144,299)
+test search/dense-405b-sn40l-64 ... bench:  48,215,760 ns/iter (+/- 178,815)
+test search/moe-1t-h100x1024 ... bench:   8,976,316 ns/iter (+/- 71,255)
+cpu-1 05-B
+test search/dense-405b-h100x64 ... bench:   6,855,931 ns/iter (+/- 85,754)
+test search/dense-405b-sn40l-64 ... bench:  39,611,119 ns/iter (+/- 520,624)
+test search/moe-1t-h100x1024 ... bench:   3,873,273 ns/iter (+/- 46,931)
+cpu-1 06-A
+test search/dense-405b-h100x64 ... bench:   9,053,737 ns/iter (+/- 183,307)
+test search/dense-405b-sn40l-64 ... bench:  47,731,614 ns/iter (+/- 492,371)
+test search/moe-1t-h100x1024 ... bench:   8,861,267 ns/iter (+/- 88,097)
+cpu-1 07-A
+test search/dense-405b-h100x64 ... bench:   8,896,932 ns/iter (+/- 138,604)
+test search/dense-405b-sn40l-64 ... bench:  47,660,304 ns/iter (+/- 424,759)
+test search/moe-1t-h100x1024 ... bench:   8,868,795 ns/iter (+/- 59,476)
+cpu-1 08-B
+test search/dense-405b-h100x64 ... bench:   6,859,997 ns/iter (+/- 196,061)
+test search/dense-405b-sn40l-64 ... bench:  39,882,486 ns/iter (+/- 336,617)
+test search/moe-1t-h100x1024 ... bench:   3,883,745 ns/iter (+/- 50,267)
+cpu-2 01-A
+test search/dense-405b-h100x64 ... bench:  10,015,986 ns/iter (+/- 117,198)
+test search/dense-405b-sn40l-64 ... bench:  48,797,932 ns/iter (+/- 500,020)
+test search/moe-1t-h100x1024 ... bench:   9,238,766 ns/iter (+/- 142,169)
+cpu-2 02-B
+test search/dense-405b-h100x64 ... bench:   6,647,342 ns/iter (+/- 62,659)
+test search/dense-405b-sn40l-64 ... bench:  39,445,375 ns/iter (+/- 268,243)
+test search/moe-1t-h100x1024 ... bench:   3,354,926 ns/iter (+/- 35,172)
+cpu-2 03-B
+test search/dense-405b-h100x64 ... bench:   6,486,265 ns/iter (+/- 34,863)
+test search/dense-405b-sn40l-64 ... bench:  39,255,278 ns/iter (+/- 206,698)
+test search/moe-1t-h100x1024 ... bench:   3,322,204 ns/iter (+/- 21,300)
+cpu-2 04-A
+test search/dense-405b-h100x64 ... bench:   9,940,285 ns/iter (+/- 43,477)
+test search/dense-405b-sn40l-64 ... bench:  48,270,347 ns/iter (+/- 307,846)
+test search/moe-1t-h100x1024 ... bench:   9,076,548 ns/iter (+/- 89,052)
+cpu-2 05-B
+test search/dense-405b-h100x64 ... bench:   6,485,765 ns/iter (+/- 109,446)
+test search/dense-405b-sn40l-64 ... bench:  39,143,646 ns/iter (+/- 349,193)
+test search/moe-1t-h100x1024 ... bench:   3,299,801 ns/iter (+/- 33,951)
+cpu-2 06-A
+test search/dense-405b-h100x64 ... bench:   9,918,404 ns/iter (+/- 62,163)
+test search/dense-405b-sn40l-64 ... bench:  48,319,420 ns/iter (+/- 125,459)
+test search/moe-1t-h100x1024 ... bench:   9,105,409 ns/iter (+/- 65,346)
+cpu-2 07-A
+test search/dense-405b-h100x64 ... bench:  10,149,873 ns/iter (+/- 69,820)
+test search/dense-405b-sn40l-64 ... bench:  48,516,988 ns/iter (+/- 259,884)
+test search/moe-1t-h100x1024 ... bench:   9,089,591 ns/iter (+/- 45,719)
+cpu-2 08-B
+test search/dense-405b-h100x64 ... bench:   6,556,839 ns/iter (+/- 27,297)
+test search/dense-405b-sn40l-64 ... bench:  38,990,285 ns/iter (+/- 333,019)
+test search/moe-1t-h100x1024 ... bench:   3,320,549 ns/iter (+/- 12,744)

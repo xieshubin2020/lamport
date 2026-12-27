@@ -1,0 +1,50 @@
+diff --git a/crates/lamport-core/src/cost/placement.rs b/crates/lamport-core/src/cost/placement.rs
+index 2140a30..949fe4c 100644
+--- a/crates/lamport-core/src/cost/placement.rs
++++ b/crates/lamport-core/src/cost/placement.rs
+@@ -2334,11 +2334,19 @@ enum SolverOption {
+ /// Run `pb` on each of [`SOLVER_PATHS`] until one ends in a status other than a solver error;
+ /// `configure` sets the caller's options on each attempt. Never panics: a problem every path
+ /// fails on is an error.
++#[track_caller]
+ fn run_highs(
+     pb: &RowProblem,
+     configure: impl Fn(&mut highs::Model),
+ ) -> Result<highs::SolvedModel, CostError> {
+     let mut last = String::new();
++    use std::hash::{Hash, Hasher};
++    let mut h = std::hash::DefaultHasher::new();
++    let text = format!("{pb:?}");
++    text.hash(&mut h);
++    let line = std::panic::Location::caller().line();
++    let begin = std::time::Instant::now();
++    let mut setup = 0;
+     for path in SOLVER_PATHS {
+         let mut model = pb.clone().optimise(Sense::Minimise);
+         model.make_quiet();
+@@ -2350,6 +2358,7 @@ fn run_highs(
+                 SolverOption::Int(x) => model.set_option(k, x),
+             }
+         }
++        setup += begin.elapsed().as_nanos();
+         match model.try_solve() {
+             Ok(solved)
+                 if !matches!(
+@@ -2361,6 +2370,11 @@ fn run_highs(
+                         | HighsModelStatus::Unknown
+                 ) =>
+             {
++                let elapsed = begin.elapsed().as_nanos();
++                eprintln!("L9 {} {:?} {} {} {} {} {} {:?} {}", line, std::thread::current().id(), pb.num_cols(), pb.num_rows(), h.finish(), setup, elapsed, solved.status(), solved.simplex_iteration_count());
++                if std::env::var_os("LAMPORT9_LP").is_some() {
++                    eprintln!("PROBLEM {} {}", h.finish(), text);
++                }
+                 return Ok(solved);
+             }
+             Ok(solved) => last = format!("{:?}", solved.status()),
+@@ -2375,4 +2389,5 @@ fn run_highs(
+ /// Solve to optimality (no MIP gap), optionally starting from a known feasible `start`.
++#[track_caller]
+ fn solve_exact(
+     pb: &RowProblem,
+     mip: bool,

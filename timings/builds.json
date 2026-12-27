@@ -1,0 +1,99 @@
+{
+  "input_manifest_sha256": {
+    "A": "69803985dcc1838f1c331a710b064d643870be251626a64f2dfd419227b28939",
+    "B": "a1b6208564d265e55111aa64cf5a0f31c5a419f5c3ec5ba5b48d38db1dec750c"
+  },
+  "linux": {
+    "arch": "aarch64",
+    "builds": {
+      "A": {
+        "command": [
+          "cargo",
+          "bench",
+          "-p",
+          "lamport-core",
+          "--bench",
+          "search",
+          "--locked",
+          "--no-run",
+          "--message-format=json-render-diagnostics"
+        ],
+        "flags": {
+          "CARGO_BUILD_JOBS": "2",
+          "CARGO_INCREMENTAL": "0",
+          "CMAKE_BUILD_PARALLEL_LEVEL": "2",
+          "RUSTFLAGS": null
+        },
+        "sha256": "f1683e7d9753362801dace87ba8b6624e414b4104a4e2f4e6a205fecffb1b2ec"
+      },
+      "B": {
+        "command": [
+          "cargo",
+          "bench",
+          "-p",
+          "lamport-core",
+          "--bench",
+          "search",
+          "--locked",
+          "--no-run",
+          "--message-format=json-render-diagnostics"
+        ],
+        "flags": {
+          "CARGO_BUILD_JOBS": "2",
+          "CARGO_INCREMENTAL": "0",
+          "CMAKE_BUILD_PARALLEL_LEVEL": "2",
+          "RUSTFLAGS": null
+        },
+        "sha256": "7aeba5e2cc24213a38ed572deec005f3603ba62b4964fbc5c1a06aece04a3066"
+      }
+    },
+    "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+    "changes": [
+      "crates/lamport-core/src/cost/placement.rs",
+      "crates/lamport-core/src/cost/search.rs",
+      "crates/lamport-core/src/cost/stats.rs"
+    ],
+    "cmake": "cmake version 3.28.3",
+    "kernel": "6.8.0-155-generic",
+    "os": "Linux",
+    "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-unknown-linux-gnu\nrelease: 1.100.0\nLLVM version: 23.1.5",
+    "sha": {
+      "A": "61c837d9b7c685cece33b8247d19982c2187f35a",
+      "B": "50e94ccf6ba452523c80dc192d21edae3c9cb361"
+    }
+  },
+  "mac": {
+    "binary": {
+      "A": {
+        "search": {
+          "sha256": "f7ec2f348ed113d555ee104f5e811fa78f9002d27591bd0e5ced74c605a60054"
+        },
+        "step": {
+          "sha256": "ae2bc5ee65b0a3b07cd3b29b9eef8ea55b3010fe7c6512fad0503db679a8df50"
+        }
+      },
+      "B": {
+        "search": {
+          "sha256": "ef7f85161e1ea51922730c02cb99dccf06b272b68ca6a26cab2ef4f6247ad093"
+        },
+        "step": {
+          "sha256": "f02b9a1d6b2756d15a77bbaf512a6b67db0faaa233fa3ccf89826ed63dc7b75a"
+        }
+      }
+    },
+    "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+    "changes": [
+      "crates/lamport-core/src/cost/placement.rs",
+      "crates/lamport-core/src/cost/search.rs",
+      "crates/lamport-core/src/cost/stats.rs"
+    ],
+    "cmake": "cmake version 4.4.2",
+    "cpu": "machdep.cpu.brand_string: Apple M4 Pro\nhw.activecpu: 12\nhw.memsize: 25769803776\nhw.perflevel0.logicalcpu: 8\nhw.perflevel1.logicalcpu: 4",
+    "ids": {
+      "A": "61c837d9b7c685cece33b8247d19982c2187f35a",
+      "B": "50e94ccf6ba452523c80dc192d21edae3c9cb361"
+    },
+    "mac": "ProductName:\t\tmacOS\nProductVersion:\t\t27.3\nBuildVersion:\t\t26C62",
+    "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5"
+  }
+}
