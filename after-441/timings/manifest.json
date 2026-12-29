@@ -1,0 +1,57 @@
+{
+  "builds": {
+    "A": {
+      "binary": "target-A/release/build/lamport-core/0c638ac7f18ddd8e/out/search-0c638ac7f18ddd8e",
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--bench",
+        "search",
+        "--locked",
+        "--no-run",
+        "--message-format=json-render-diagnostics"
+      ],
+      "sha256": "fd69c8ad69b9553e18bd4dce0bfe139866d28dc67aa21daeb2eaea0345e168a4"
+    },
+    "B": {
+      "binary": "target-B/release/build/lamport-core/0c638ac7f18ddd8e/out/search-0c638ac7f18ddd8e",
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--bench",
+        "search",
+        "--locked",
+        "--no-run",
+        "--message-format=json-render-diagnostics"
+      ],
+      "sha256": "a6df03b001e4126a8c15cff9f26a46bd524331183ff60db721347b0f63deae17"
+    }
+  },
+  "info": {
+    "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+    "cmake": "cmake version 4.4.2",
+    "cpu": "machdep.cpu.brand_string: Apple M4 Pro\nhw.activecpu: 12\nhw.memsize: 25769803776",
+    "flags": {
+      "CARGO_BUILD_JOBS": "1",
+      "CMAKE_BUILD_PARALLEL_LEVEL": "1",
+      "RAYON_NUM_THREADS": null,
+      "RUSTFLAGS": null,
+      "RUSTUP_TOOLCHAIN": "1.100.0",
+      "RUST_TEST_THREADS": null
+    },
+    "mac": "ProductName:\t\tmacOS\nProductVersion:\t\t27.3\nBuildVersion:\t\t26C62",
+    "nice": 19,
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5"
+  },
+  "main": "332297ae82a11eb10b1499893ad4f6b5b676a628",
+  "order": "ABBABAAB",
+  "tip": "2397343f43d4df89c96967cc95fb3e60a09e4db1",
+  "trees": {
+    "A": "f43954b8e39051b4686b932fe7c064702ee1864e",
+    "B": "f340b0bde02cf73fd0a26227e5ad693c795b95a4"
+  }
+}

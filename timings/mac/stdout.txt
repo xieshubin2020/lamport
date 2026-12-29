@@ -1,0 +1,1853 @@
+== 01-A ==
+    Finished `bench` profile [optimized] target(s) in 0.44s
+     Running unittests src/lib.rs (<run>/target-A/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 41 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 41 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-A/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.118 s (2585 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [8.5071 ms 9.1929 ms 9.8194 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.799 s (550 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [40.040 ms 45.052 ms 48.473 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.394 s (1925 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [10.113 ms 10.685 ms 11.711 ms]
+
+     Running benches/step.rs (<run>/target-A/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0090 s (1.2M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [4.5807 µs 4.7116 µs 4.8517 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0844 s (298k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [14.178 µs 14.393 µs 14.629 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.2004 s (10k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [522.89 µs 532.26 µs 541.09 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+== 02-B ==
+    Finished `bench` profile [optimized] target(s) in 0.18s
+     Running unittests src/lib.rs (<run>/target-B/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-B/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.574 s (1705 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [9.1751 ms 10.065 ms 11.639 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.361 s (495 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [38.440 ms 39.259 ms 40.779 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.279 s (3740 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [5.7064 ms 6.6859 ms 7.4565 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+     Running benches/step.rs (<run>/target-B/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0177 s (1.1M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [4.6223 µs 4.7784 µs 4.9264 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  7 (7.00%) high mild
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0789 s (293k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [16.819 µs 17.417 µs 18.216 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.3112 s (10k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [570.02 µs 584.27 µs 599.64 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+== 03-C ==
+    Finished `bench` profile [optimized] target(s) in 0.25s
+     Running unittests src/lib.rs (<run>/target-C/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-C/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.285 s (2255 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [7.5212 ms 7.9047 ms 8.5783 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.021 s (495 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [38.118 ms 39.462 ms 40.889 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.100 s (4180 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [4.6512 ms 4.8103 ms 5.0228 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+     Running benches/step.rs (<run>/target-C/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0093 s (1.2M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.5745 µs 3.6629 µs 3.7577 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0541 s (359k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [14.375 µs 14.688 µs 15.006 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 6.7401 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [451.58 µs 463.80 µs 482.34 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+== 04-B ==
+    Finished `bench` profile [optimized] target(s) in 0.22s
+     Running unittests src/lib.rs (<run>/target-B/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-B/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.167 s (2255 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [8.3017 ms 8.8440 ms 9.2820 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.506 s (550 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [37.547 ms 38.347 ms 39.219 ms]
+Found 3 outliers among 10 measurements (30.00%)
+  1 (10.00%) low mild
+  1 (10.00%) high mild
+  1 (10.00%) high severe
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.171 s (4015 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [5.7662 ms 6.1359 ms 6.4331 ms]
+
+     Running benches/step.rs (<run>/target-B/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0192 s (1.1M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [4.3284 µs 4.4100 µs 4.4991 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0516 s (333k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [16.353 µs 17.565 µs 18.853 µs]
+Found 13 outliers among 100 measurements (13.00%)
+  9 (9.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 6.8063 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [454.84 µs 462.54 µs 471.55 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+
+== 05-C ==
+    Finished `bench` profile [optimized] target(s) in 0.21s
+     Running unittests src/lib.rs (<run>/target-C/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-C/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.395 s (2640 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [7.0477 ms 7.3437 ms 7.6834 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 21.333 s (495 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [39.221 ms 41.192 ms 43.598 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.059 s (3685 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [5.8792 ms 6.1012 ms 6.3796 ms]
+
+     Running benches/step.rs (<run>/target-C/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0261 s (889k iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [5.6932 µs 6.1170 µs 6.6363 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0930 s (247k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [19.717 µs 20.536 µs 21.472 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 7.1182 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [507.82 µs 519.17 µs 531.91 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+
+== 06-A ==
+    Finished `bench` profile [optimized] target(s) in 0.22s
+     Running unittests src/lib.rs (<run>/target-A/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 41 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 41 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-A/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.145 s (1595 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [12.257 ms 13.157 ms 14.123 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.937 s (440 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [35.955 ms 42.306 ms 50.922 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.076 s (2420 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [7.2796 ms 7.7597 ms 8.5316 ms]
+
+     Running benches/step.rs (<run>/target-A/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0144 s (1.3M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.2089 µs 3.2539 µs 3.3077 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0160 s (434k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [11.024 µs 11.164 µs 11.318 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  7 (7.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.7333 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [394.99 µs 403.76 µs 412.74 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+== 07-C ==
+    Finished `bench` profile [optimized] target(s) in 0.20s
+     Running unittests src/lib.rs (<run>/target-C/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-C/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.323 s (3355 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [5.4859 ms 5.6675 ms 5.8457 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.568 s (660 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [33.732 ms 36.425 ms 38.454 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.088 s (3850 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [5.1441 ms 5.3283 ms 5.4666 ms]
+Found 2 outliers among 10 measurements (20.00%)
+  1 (10.00%) low severe
+  1 (10.00%) high mild
+
+     Running benches/step.rs (<run>/target-C/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0031 s (1.1M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [4.2081 µs 4.2926 µs 4.3872 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0432 s (338k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [15.952 µs 16.600 µs 17.501 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.0625 s (10k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [492.63 µs 503.96 µs 516.92 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+== 08-A ==
+    Finished `bench` profile [optimized] target(s) in 0.17s
+     Running unittests src/lib.rs (<run>/target-A/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 41 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 41 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-A/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.395 s (1595 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [11.553 ms 12.727 ms 13.732 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 21.619 s (385 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [50.138 ms 54.098 ms 58.115 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.196 s (1925 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [7.9199 ms 8.8204 ms 10.506 ms]
+
+     Running benches/step.rs (<run>/target-A/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0065 s (1.3M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.6026 µs 3.6447 µs 3.6868 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0037 s (399k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [12.890 µs 13.067 µs 13.260 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 6.0897 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [404.68 µs 411.03 µs 417.59 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+== 09-B ==
+    Finished `bench` profile [optimized] target(s) in 0.21s
+     Running unittests src/lib.rs (<run>/target-B/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-B/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.230 s (2420 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [7.6695 ms 8.1351 ms 8.5497 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.564 s (660 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [29.980 ms 31.091 ms 32.546 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.007 s (4455 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [4.3084 ms 4.4818 ms 4.6439 ms]
+
+     Running benches/step.rs (<run>/target-B/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0139 s (1.5M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.4258 µs 3.4662 µs 3.5144 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0610 s (399k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [12.396 µs 12.609 µs 12.830 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 6.6194 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [417.41 µs 424.38 µs 431.43 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+== 10-B ==
+    Finished `bench` profile [optimized] target(s) in 0.20s
+     Running unittests src/lib.rs (<run>/target-B/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-B/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.255 s (2860 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [7.6323 ms 8.0994 ms 8.6004 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.455 s (605 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [30.902 ms 32.260 ms 33.718 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.218 s (4455 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [4.2635 ms 4.5629 ms 4.8886 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+     Running benches/step.rs (<run>/target-B/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0072 s (1.3M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.4585 µs 3.5168 µs 3.5788 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0170 s (414k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [13.594 µs 14.295 µs 15.150 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 6.9328 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [442.12 µs 453.41 µs 464.92 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+== 11-A ==
+    Finished `bench` profile [optimized] target(s) in 0.24s
+     Running unittests src/lib.rs (<run>/target-A/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 41 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 41 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-A/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.139 s (1870 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [11.412 ms 12.109 ms 13.580 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.611 s (495 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [42.072 ms 43.396 ms 44.334 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.050 s (2255 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [10.153 ms 10.467 ms 10.860 ms]
+
+     Running benches/step.rs (<run>/target-A/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0067 s (1.3M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [4.0584 µs 4.2471 µs 4.4843 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0286 s (338k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [14.456 µs 15.453 µs 16.983 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 7.1015 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [477.64 µs 487.24 µs 496.31 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+== 12-C ==
+    Finished `bench` profile [optimized] target(s) in 0.24s
+     Running unittests src/lib.rs (<run>/target-C/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-C/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.243 s (2585 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [6.3142 ms 6.6617 ms 7.0919 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.202 s (550 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [34.493 ms 35.922 ms 37.047 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.020 s (4620 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [4.0785 ms 4.2203 ms 4.4491 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+     Running benches/step.rs (<run>/target-C/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0120 s (1.3M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.4624 µs 3.5058 µs 3.5566 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0670 s (364k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [13.181 µs 13.502 µs 13.803 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  7 (7.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 6.5617 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [437.72 µs 445.59 µs 454.20 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+== 13-A ==
+    Finished `bench` profile [optimized] target(s) in 0.16s
+     Running unittests src/lib.rs (<run>/target-A/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 41 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 41 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-A/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.296 s (1980 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [9.4106 ms 9.8741 ms 10.424 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.808 s (550 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [41.188 ms 43.651 ms 45.338 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.347 s (1980 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [8.2429 ms 8.4946 ms 8.9227 ms]
+
+     Running benches/step.rs (<run>/target-A/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0137 s (1.3M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.7125 µs 3.7530 µs 3.8038 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0034 s (348k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [12.816 µs 13.019 µs 13.225 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  7 (7.00%) high mild
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.0897 s (10k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [442.85 µs 450.99 µs 458.36 µs]
+
+== 14-C ==
+    Finished `bench` profile [optimized] target(s) in 0.21s
+     Running unittests src/lib.rs (<run>/target-C/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-C/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.249 s (3135 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [6.1809 ms 6.5258 ms 6.9469 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 21.233 s (605 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [32.481 ms 33.829 ms 34.851 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.182 s (4785 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [4.3826 ms 4.5883 ms 4.7364 ms]
+
+     Running benches/step.rs (<run>/target-C/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0069 s (1.4M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.4564 µs 3.6538 µs 3.8550 µs]
+Found 18 outliers among 100 measurements (18.00%)
+  5 (5.00%) high mild
+  13 (13.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0245 s (394k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [12.134 µs 12.412 µs 12.719 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.7251 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [362.20 µs 364.51 µs 367.26 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+
+== 15-B ==
+    Finished `bench` profile [optimized] target(s) in 0.21s
+     Running unittests src/lib.rs (<run>/target-B/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-B/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.295 s (3025 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [6.9360 ms 7.9216 ms 8.4525 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.292 s (495 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [36.579 ms 40.306 ms 43.321 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.086 s (3685 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [4.6687 ms 5.1775 ms 5.8186 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) low mild
+
+     Running benches/step.rs (<run>/target-B/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0029 s (1.6M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.0199 µs 3.0373 µs 3.0582 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0228 s (449k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [11.022 µs 11.137 µs 11.292 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.5771 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [420.90 µs 461.91 µs 508.16 µs]
+Found 10 outliers among 100 measurements (10.00%)
+  2 (2.00%) high mild
+  8 (8.00%) high severe
+
+== 16-C ==
+    Finished `bench` profile [optimized] target(s) in 0.21s
+     Running unittests src/lib.rs (<run>/target-C/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-C/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.238 s (3300 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [6.0511 ms 6.4103 ms 6.7359 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 21.194 s (660 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [31.264 ms 32.841 ms 35.394 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.150 s (5225 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [3.7892 ms 4.0204 ms 4.4484 ms]
+
+     Running benches/step.rs (<run>/target-C/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0016 s (1.4M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.5341 µs 3.6104 µs 3.6868 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  7 (7.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0493 s (414k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [12.274 µs 12.506 µs 12.759 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.9393 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [401.22 µs 406.37 µs 412.56 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+== 17-B ==
+    Finished `bench` profile [optimized] target(s) in 0.20s
+     Running unittests src/lib.rs (<run>/target-B/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 44 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 44 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-B/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.240 s (2530 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [7.0658 ms 7.3444 ms 7.7088 ms]
+Found 2 outliers among 10 measurements (20.00%)
+  2 (20.00%) high mild
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.547 s (660 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [31.024 ms 33.430 ms 35.733 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.159 s (4950 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [3.9045 ms 4.0379 ms 4.1398 ms]
+
+     Running benches/step.rs (<run>/target-B/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0091 s (1.6M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.1416 µs 3.1616 µs 3.1817 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0095 s (454k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [10.803 µs 10.864 µs 10.934 µs]
+Found 12 outliers among 100 measurements (12.00%)
+  2 (2.00%) low mild
+  6 (6.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.7434 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [371.95 µs 377.58 µs 383.61 µs]
+Found 11 outliers among 100 measurements (11.00%)
+  2 (2.00%) low mild
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+
+== 18-A ==
+    Finished `bench` profile [optimized] target(s) in 0.21s
+     Running unittests src/lib.rs (<run>/target-A/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 41 tests
+test calibrate::tests::exact_on_noise_free_data ... ignored
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ignored
+test calibrate::tests::recovers_known_parameters ... ignored
+test calibrate::tests::rejects_unsupported_fits ... ignored
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ignored
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ignored
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ignored
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ignored
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ignored
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ignored
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ignored
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ignored
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ignored
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ignored
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ignored
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ignored
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ignored
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ignored
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ignored
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ignored
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ignored
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ignored
+test cost::search::tests::tpot_floor_bounds_every_search ... ignored
+test cost::stats::tests::dedup_is_bit_identical ... ignored
+test cost::stats::tests::degenerate_max ... ignored
+test cost::stats::tests::distinct_is_bit_identical ... ignored
+test cost::stats::tests::fast_expected_max_matches_naive ... ignored
+test cost::stats::tests::ndtr_values ... ignored
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ignored
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ignored
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ignored
+test graph::tests::a_link_load_holds_the_link_below_it ... ignored
+test graph::tests::colocated_instances_join_a_mix ... ignored
+test graph::tests::lanes_grow_with_the_machines_in_use ... ignored
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ignored
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ignored
+test units::tests::exact_suffixes ... ignored
+test units::tests::rejects_guesses ... ignored
+
+test result: ok. 0 passed; 0 failed; 41 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running benches/search.rs (<run>/target-A/release/build/lamport-core/befb2f616419fc77/out/search-befb2f616419fc77)
+Benchmarking search/dense-405b-h100x64
+Benchmarking search/dense-405b-h100x64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-h100x64: Collecting 10 samples in estimated 20.188 s (2695 iterations)
+Benchmarking search/dense-405b-h100x64: Analyzing
+search/dense-405b-h100x64
+                        time:   [7.7326 ms 8.0394 ms 8.3919 ms]
+
+Benchmarking search/dense-405b-sn40l-64
+Benchmarking search/dense-405b-sn40l-64: Warming up for 3.0000 s
+Benchmarking search/dense-405b-sn40l-64: Collecting 10 samples in estimated 20.148 s (605 iterations)
+Benchmarking search/dense-405b-sn40l-64: Analyzing
+search/dense-405b-sn40l-64
+                        time:   [31.344 ms 32.739 ms 33.985 ms]
+
+Benchmarking search/moe-1t-h100x1024
+Benchmarking search/moe-1t-h100x1024: Warming up for 3.0000 s
+Benchmarking search/moe-1t-h100x1024: Collecting 10 samples in estimated 20.305 s (2970 iterations)
+Benchmarking search/moe-1t-h100x1024: Analyzing
+search/moe-1t-h100x1024 time:   [6.7528 ms 6.8755 ms 7.0200 ms]
+Found 1 outliers among 10 measurements (10.00%)
+  1 (10.00%) high mild
+
+     Running benches/step.rs (<run>/target-A/release/build/lamport-core/c28acb6df11a676f/out/step-c28acb6df11a676f)
+Benchmarking step/dense-70b-corsair
+Benchmarking step/dense-70b-corsair: Warming up for 3.0000 s
+Benchmarking step/dense-70b-corsair: Collecting 100 samples in estimated 5.0056 s (1.6M iterations)
+Benchmarking step/dense-70b-corsair: Analyzing
+step/dense-70b-corsair  time:   [3.0916 µs 3.1190 µs 3.1525 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+
+Benchmarking step/dense-70b-per-layer
+Benchmarking step/dense-70b-per-layer: Warming up for 3.0000 s
+Benchmarking step/dense-70b-per-layer: Collecting 100 samples in estimated 5.0526 s (429k iterations)
+Benchmarking step/dense-70b-per-layer: Analyzing
+step/dense-70b-per-layer
+                        time:   [10.876 µs 11.000 µs 11.125 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking step/deepseek-v3-ep-sn40l
+Benchmarking step/deepseek-v3-ep-sn40l: Warming up for 3.0000 s
+Benchmarking step/deepseek-v3-ep-sn40l: Collecting 100 samples in estimated 5.5571 s (15k iterations)
+Benchmarking step/deepseek-v3-ep-sn40l: Analyzing
+step/deepseek-v3-ep-sn40l
+                        time:   [366.61 µs 370.82 µs 375.48 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild

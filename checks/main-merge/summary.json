@@ -1,0 +1,35 @@
+{
+  "commands": {
+    "all": 0,
+    "clippy": 0,
+    "fmt": 0,
+    "format": 0,
+    "headroom": 0,
+    "machines": 0,
+    "maturin": 0,
+    "mypy": 0,
+    "python": 0,
+    "ruff": 0,
+    "rust": 0,
+    "sync": 0,
+    "versions": 0
+  },
+  "local_integration_only": true,
+  "machines": 44,
+  "parents": [
+    "0dde64e14a047a09db50c14a8dd5f6b3499b442a",
+    "2397343f43d4df89c96967cc95fb3e60a09e4db1"
+  ],
+  "pytest": {
+    "failed": 0,
+    "passed": 2332,
+    "skipped": 24
+  },
+  "rust": {
+    "failed": 0,
+    "ignored": 4,
+    "passed": 153
+  },
+  "source_clean_afterwards": true,
+  "source_tree": "ea76d9ed2aa39f5ef37b056cc33ec645db1d9376"
+}

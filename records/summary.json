@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "engine": 5948,
+    "hal": 11231,
+    "matched": 17179,
+    "none": 6692,
+    "plan": 10487,
+    "ties": 3644,
+    "unpruned": 400
+  },
+  "errors": [],
+  "mismatches": [],
+  "suites": {
+    "expanded": {
+      "byte_identical": true,
+      "counts": {
+        "engine": 400,
+        "hal": 5683,
+        "matched": 6083,
+        "none": 2340,
+        "plan": 3743,
+        "ties": 1460,
+        "unpruned": 142
+      },
+      "inputs_sha256": "2b7d97f42ad0eb1bb96a1a7398e8617f2fa96416a95ecefd219a11f571a173b3",
+      "outputs_sha256": {
+        "A": "6c59b8d5015a509deea87cbdde7eb48fb355e3201a5a45654e39a5eaa109443e",
+        "B": "6c59b8d5015a509deea87cbdde7eb48fb355e3201a5a45654e39a5eaa109443e",
+        "C": "6c59b8d5015a509deea87cbdde7eb48fb355e3201a5a45654e39a5eaa109443e"
+      },
+      "requested": 6083
+    },
+    "original": {
+      "byte_identical": true,
+      "counts": {
+        "engine": 5548,
+        "hal": 5548,
+        "matched": 11096,
+        "none": 4352,
+        "plan": 6744,
+        "ties": 2184,
+        "unpruned": 258
+      },
+      "inputs_sha256": "e98bbc46b5af05d9f51bc33dd379bb2eec9b6d3e9ada6a989748bc95246eee18",
+      "outputs_sha256": {
+        "A": "e0c66ee94f7f309a87165ba6936bfc8ac166f3d4ff0e77cd418a21ad187ff5ce",
+        "B": "e0c66ee94f7f309a87165ba6936bfc8ac166f3d4ff0e77cd418a21ad187ff5ce",
+        "C": "e0c66ee94f7f309a87165ba6936bfc8ac166f3d4ff0e77cd418a21ad187ff5ce"
+      },
+      "requested": 11096
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "builds": {
+    "A": {
+      "binary_sha256": "c702570e2c25cd596888559380c99a80cab9c41b00aacfb074e41d465180ca82",
+      "cmd": [
+        "cargo",
+        "build",
+        "-p",
+        "lamport-core",
+        "--example",
+        "audit",
+        "--release",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ],
+      "revision": "332297ae82a11eb10b1499893ad4f6b5b676a628",
+      "tree": "f43954b8e39051b4686b932fe7c064702ee1864e"
+    },
+    "B": {
+      "binary_sha256": "97de77eafc85a1f90eae381f56cbed197e54a761848e32f7c0e583b2a8e30768",
+      "cmd": [
+        "cargo",
+        "build",
+        "-p",
+        "lamport-core",
+        "--example",
+        "audit",
+        "--release",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ],
+      "revision": "8245c758172566cbaeb7982838857220376104b0",
+      "tree": "f340b0bde02cf73fd0a26227e5ad693c795b95a4"
+    }
+  },
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "driver_sha256": "f4e151b022cc8e018512e088a0be09e6fa1c68fbe611479eb0e65b78e0994f77",
+  "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5"
+}

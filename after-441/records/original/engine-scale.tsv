@@ -1,0 +1,4 @@
+ordinal	request	model	machine	nodes	weights	mode	stages	batch	context	pp_limit	tie_band	prune	ttft_limit_s	outcome	candidates	placed	pruned	ties	sha256_A	sha256_B
+5549	engine-scale-dense-h100	llama-3.1-405b	h100x8-nvlink	8	bf16	engine	rebalance	64	4096	0	0.1	1	0	plan	64	5	59	3	68d7f96c0e8b177bd2c6f0e1bb67619ea7dcd1ff57c5f7217c636accd305b434	68d7f96c0e8b177bd2c6f0e1bb67619ea7dcd1ff57c5f7217c636accd305b434
+5550	engine-scale-dense-sn40l	llama-3.1-405b	sn40l-16	4	bf16	engine	rebalance	64	4096	0	0.1	1	0	plan	64	7	57	2	43ec15e4d61b8fca3983a127451ecfa49ebb9a36ff14870c6854c315e41d5c3c	43ec15e4d61b8fca3983a127451ecfa49ebb9a36ff14870c6854c315e41d5c3c
+5551	engine-scale-moe-h100	kimi-k2	h100x8-nvlink	128	fp8	engine	rebalance	256	4096	0	0.1	1	0	plan	204	7	197	3	6330e20e8588228b0a23d405245477f0aabfb934d46769531fc9538673f379ad	6330e20e8588228b0a23d405245477f0aabfb934d46769531fc9538673f379ad

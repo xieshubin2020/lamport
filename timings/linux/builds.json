@@ -1,0 +1,88 @@
+{
+  "arch": "aarch64",
+  "builds": {
+    "A": {
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--bench",
+        "search",
+        "--locked",
+        "--no-run",
+        "--message-format=json-render-diagnostics"
+      ],
+      "flags": {
+        "CARGO_BUILD_JOBS": "1",
+        "CARGO_INCREMENTAL": "0",
+        "CMAKE_BUILD_PARALLEL_LEVEL": "1",
+        "RUSTFLAGS": null
+      },
+      "sha256": "37200f8743b2c52f8b59e1806779748060217955fa8baa1ba4641005230c3c79"
+    },
+    "B": {
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--bench",
+        "search",
+        "--locked",
+        "--no-run",
+        "--message-format=json-render-diagnostics"
+      ],
+      "flags": {
+        "CARGO_BUILD_JOBS": "1",
+        "CARGO_INCREMENTAL": "0",
+        "CMAKE_BUILD_PARALLEL_LEVEL": "1",
+        "RUSTFLAGS": null
+      },
+      "sha256": "5c7b950abba0f42d625ddcbdd2b0ca6971a32adf0d63ca203f3fcb83416ea8aa"
+    },
+    "C": {
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--bench",
+        "search",
+        "--locked",
+        "--no-run",
+        "--message-format=json-render-diagnostics"
+      ],
+      "flags": {
+        "CARGO_BUILD_JOBS": "1",
+        "CARGO_INCREMENTAL": "0",
+        "CMAKE_BUILD_PARALLEL_LEVEL": "1",
+        "RUSTFLAGS": null
+      },
+      "sha256": "a689584ac122d1de9230a1052f48fc44f905ad457095f8434a9ca10db0dba7bf"
+    }
+  },
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "changes": {
+    "B": [
+      "crates/lamport-core/src/cost/placement.rs",
+      "crates/lamport-core/src/cost/stats.rs"
+    ],
+    "C": [
+      "crates/lamport-core/src/cost/placement.rs",
+      "crates/lamport-core/src/cost/search.rs",
+      "crates/lamport-core/src/cost/stats.rs"
+    ]
+  },
+  "cmake": "cmake version 3.28.3",
+  "kernel": "6.8.0-155-generic",
+  "measurement": "GNU time around taskset and the executable",
+  "order": "ABCBCACABBACACBCBA",
+  "os": "Linux",
+  "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-unknown-linux-gnu\nrelease: 1.100.0\nLLVM version: 23.1.5",
+  "sha": {
+    "A": "d5b0a33fa048e9a65e4af54d36eed133132f61e6",
+    "B": "d52254f3934297e2e32be22f6b576d7e222cfcbf",
+    "C": "8822a40ce1b8d53202ca8f3f86c530cf21fa8e48"
+  }
+}

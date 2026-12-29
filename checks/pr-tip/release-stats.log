@@ -1,0 +1,166 @@
+PROPTEST_RNG_SEED=30211 cargo test --locked --release -p lamport-core --lib cost::stats::tests
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling libc v0.2.191
+   Compiling cfg-if v1.0.5
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.17
+   Compiling cc v1.13.0
+   Compiling glob v0.3.4
+   Compiling serde_core v1.0.229
+   Compiling clang-sys v1.9.1
+   Compiling prettyplease v0.2.37
+   Compiling regex-syntax v0.8.12
+   Compiling zmij v1.0.23
+   Compiling rustversion v1.0.23
+   Compiling minimal-lexical v0.2.1
+   Compiling memchr v2.8.3
+   Compiling rand_core v0.10.1
+   Compiling nom v7.1.3
+   Compiling libloading v0.8.9
+   Compiling regex-automata v0.4.19
+   Compiling bindgen v0.72.1
+   Compiling serde v1.0.229
+   Compiling zerocopy v0.8.66
+   Compiling either v1.19.0
+   Compiling autocfg v1.5.1
+   Compiling getrandom v0.4.3
+   Compiling num-traits v0.2.19
+   Compiling itertools v0.13.0
+   Compiling regex v1.13.2
+   Compiling cexpr v0.6.0
+   Compiling zerocopy-derive v0.8.66
+   Compiling serde_derive v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling typenum v1.20.1
+   Compiling shlex v1.3.0
+   Compiling rustc-hash v2.1.4
+   Compiling log v0.4.35
+   Compiling anstyle v1.0.15
+   Compiling bitflags v2.13.2
+   Compiling rustix v1.1.6
+   Compiling hybrid-array v0.4.15
+   Compiling encoding_rs v0.8.44
+   Compiling cmake v0.1.58
+   Compiling errno v0.3.15
+   Compiling itoa v1.0.19
+   Compiling highs-sys v1.16.0
+   Compiling half v2.7.1
+   Compiling alloca v0.4.0
+   Compiling simdutf8 v0.1.5
+   Compiling multiversion_no_op v1.0.0
+   Compiling ciborium-io v0.2.2
+   Compiling clap_lex v1.1.2
+   Compiling once_cell v1.21.4
+   Compiling scopeguard v1.2.0
+   Compiling ref-cast v1.0.27
+   Compiling fastrand v2.5.0
+   Compiling tempfile v3.27.0
+   Compiling clap_builder v4.6.10
+   Compiling ciborium-ll v0.2.2
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling ref-cast-impl v1.0.27
+   Compiling serde_derive_internals v0.30.0
+   Compiling wait-timeout v0.2.1
+   Compiling thiserror v2.0.21
+   Compiling arraydeque v0.5.1
+   Compiling fnv v1.0.7
+   Compiling bit-vec v0.10.2
+   Compiling const-oid v0.10.3
+   Compiling smallvec v1.16.6
+   Compiling cast v0.3.0
+   Compiling unicode-width v0.2.3
+   Compiling quick-error v1.2.3
+   Compiling same-file v1.0.6
+   Compiling libm v0.2.16
+   Compiling walkdir v2.5.1
+   Compiling rusty-fork v0.3.1
+   Compiling annotate-snippets v0.12.18
+   Compiling criterion-plot v0.8.2
+   Compiling granit-parser v2.2.0
+   Compiling digest v0.11.3
+   Compiling bit-set v0.11.1
+   Compiling schemars_derive v1.2.3
+   Compiling ciborium v0.2.2
+   Compiling clap v4.6.10
+   Compiling encoding_rs_io v0.1.8
+   Compiling tinytemplate v1.2.1
+   Compiling rand v0.10.4
+   Compiling chacha20 v0.10.2
+   Compiling rand_xorshift v0.5.0
+   Compiling thiserror-impl v2.0.21
+   Compiling cpufeatures v0.3.1
+   Compiling page_size v0.6.0
+   Compiling anes v0.1.6
+   Compiling oorandom v11.1.5
+   Compiling nohash-hasher v0.2.0
+   Compiling base64 v0.23.1
+   Compiling dyn-clone v1.0.20
+   Compiling unarray v0.1.4
+   Compiling core_detect v1.0.0
+   Compiling proptest v1.12.0
+   Compiling schemars v1.2.3
+   Compiling serde-saphyr v2.2.0
+   Compiling highs v2.4.0
+   Compiling criterion v0.8.2
+   Compiling sha2 v0.11.3
+   Compiling hex v0.4.3
+   Compiling lamport-core v0.4.0 (<workdir>/gate-B-frozen/crates/lamport-core)
+    Finished `release` profile [optimized] target(s) in 3m 02s
+     Running unittests src/lib.rs (<workdir>/target-frozen-1229/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 6 tests
+test cost::stats::tests::dedup_is_bit_identical ... ok
+test cost::stats::tests::degenerate_max ... ok
+test cost::stats::tests::distinct_is_bit_identical ... ok
+test cost::stats::tests::fast_expected_max_matches_naive ... ok
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ok
+test cost::stats::tests::ndtr_values ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 38 filtered out; finished in 1.30s
+
+PROPTEST_RNG_SEED=81317 cargo test --locked --release -p lamport-core --lib cost::stats::tests
+    Finished `release` profile [optimized] target(s) in 0.22s
+     Running unittests src/lib.rs (<workdir>/target-frozen-1229/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 6 tests
+test cost::stats::tests::dedup_is_bit_identical ... ok
+test cost::stats::tests::degenerate_max ... ok
+test cost::stats::tests::distinct_is_bit_identical ... ok
+test cost::stats::tests::fast_expected_max_matches_naive ... ok
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ok
+test cost::stats::tests::ndtr_values ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 38 filtered out; finished in 1.22s
+
+PROPTEST_RNG_SEED=145982 cargo test --locked --release -p lamport-core --lib cost::stats::tests
+    Finished `release` profile [optimized] target(s) in 0.06s
+     Running unittests src/lib.rs (<workdir>/target-frozen-1229/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 6 tests
+test cost::stats::tests::dedup_is_bit_identical ... ok
+test cost::stats::tests::degenerate_max ... ok
+test cost::stats::tests::distinct_is_bit_identical ... ok
+test cost::stats::tests::fast_expected_max_matches_naive ... ok
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ok
+test cost::stats::tests::ndtr_values ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 38 filtered out; finished in 1.26s
+
+PROPTEST_RNG_SEED=348725 cargo test --locked --release -p lamport-core --lib cost::stats::tests
+    Finished `release` profile [optimized] target(s) in 0.07s
+     Running unittests src/lib.rs (<workdir>/target-frozen-1229/release/build/lamport-core/e31ca368c50ac681/out/lamport_core-e31ca368c50ac681)
+
+running 6 tests
+test cost::stats::tests::dedup_is_bit_identical ... ok
+test cost::stats::tests::degenerate_max ... ok
+test cost::stats::tests::distinct_is_bit_identical ... ok
+test cost::stats::tests::fast_expected_max_matches_naive ... ok
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ok
+test cost::stats::tests::ndtr_values ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 38 filtered out; finished in 1.25s

@@ -1,0 +1,26 @@
+{
+  "main-merge": {
+    "extension_sha256": "1db389b731f68a0d48acddc5293e93c3519b0cc532f7425210da9627325ed894",
+    "framework_cases": 23,
+    "framework_python": "3.13.15",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "torch_cpu": "2.15.0",
+    "transformers": "5.27.0",
+    "tree": "ea76d9ed2aa39f5ef37b056cc33ec645db1d9376",
+    "vendor_additional_case": 1,
+    "vendor_file_cases": 7
+  },
+  "pr-tip": {
+    "extension_sha256": "1acced3d1121ce64933323b48d9a95a60846c71d45243ac89a9c011721b995a4",
+    "framework_cases": 23,
+    "framework_python": "3.13.15",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "torch_cpu": "2.15.0",
+    "transformers": "5.27.0",
+    "tree": "fdadff12e1042ad6920c6417e0cf899b28416531",
+    "vendor_additional_case": 1,
+    "vendor_file_cases": 7
+  }
+}

@@ -1,0 +1,100 @@
+diff --git a/crates/lamport-core/src/cost/search.rs b/crates/lamport-core/src/cost/search.rs
+index d284e67..2304fab 100644
+--- a/crates/lamport-core/src/cost/search.rs
++++ b/crates/lamport-core/src/cost/search.rs
+@@ -749,6 +749,7 @@ impl CostModel<'_> {
+         padded: &State,
+         sizes: &[u32],
+         limit: f64,
++        screened: Option<f64>,
+     ) -> Result<Option<f64>, CostError> {
+         let bound = |total| {
+             self.pipeline_bound_down(plan, padded, &[div_down(total, f64::from(plan.pp))], total)
+@@ -759,10 +760,16 @@ impl CostModel<'_> {
+         if bound(cap)? >= limit {
+             return Ok(None);
+         }
+-        let Some(total) = ctx.relaxation_for_stages(sizes)? else {
+-            return Ok(None);
++        // Reuse only the actual LP bound of this exact split. Reapply the
++        // capacity screen above and compare with the incumbent as it stands now.
++        let lp = if let Some(lp) = screened {
++            lp
++        } else {
++            let Some(total) = ctx.relaxation_for_stages(sizes)? else {
++                return Ok(None);
++            };
++            bound(total)?
+         };
+-        let lp = bound(total)?;
+         if lp >= limit { Ok(None) } else { Ok(Some(lp)) }
+     }
+
+@@ -1096,8 +1103,14 @@ impl CostModel<'_> {
+                     if let Some(lim) = inc
+                         && !exact
+                     {
+-                        let Some(lp) =
+-                            self.competitive_lp(&ctx, &plan, &padded, &even_sizes, lim)?
++                        let Some(lp) = self.competitive_lp(
++                            &ctx,
++                            &plan,
++                            &padded,
++                            &even_sizes,
++                            lim,
++                            ready.as_ref().map(|job| job.lp),
++                        )?
+                         else {
+                             pruned += 1;
+                             continue;
+@@ -1241,6 +1254,8 @@ impl CostModel<'_> {
+ struct Prepared {
+     placed: Placed,
+     stages: StageMilpCache,
++    // Computed on the caller before dispatch, independent of the scheduling hint.
++    lp: f64,
+ }
+
+ /// Initial placements only. The LP decides whether to schedule work ahead
+@@ -1317,7 +1332,7 @@ impl<'s> Lookahead<'s, '_> {
+             else {
+                 continue;
+             };
+-            let Ok(Some(lp)) = cm.competitive_lp(&ctx, next, &padded, &sizes, limit) else {
++            let Ok(Some(lp)) = cm.competitive_lp(&ctx, next, &padded, &sizes, limit, None) else {
+                 continue;
+             };
+             // A better candidate in this batch may lower the incumbent.
+@@ -1331,7 +1346,7 @@ impl<'s> Lookahead<'s, '_> {
+                 let placed = ctx
+                     .place_for_stages_cached(&plan, &gst, &mut stages)
+                     .ok()??;
+-                Some(Prepared { placed, stages })
++                Some(Prepared { placed, stages, lp })
+             }) else {
+                 break;
+             };
+@@ -1833,6 +1848,23 @@ mod tests {
+             assert!(window.advance(1).is_none());
+             let job = window.advance(0).expect("worker placed the second split");
+             assert!(!job.stages.is_empty());
++            let screened = job.lp;
++            assert_eq!(screened.to_bits(), a.min(b).to_bits());
++            let plan = &rest[1].2;
++            let padded = cm.padded(&group_state(&state, plan)).unwrap();
++            let ctx = PlacementContext::new(&cm, plan, &padded, mode).unwrap();
++            let sizes = plan.stages(4).unwrap();
++            // The probe passed the old limit. A tighter incumbent must still
++            // prune on equality, exactly as it would on a fresh LP.
++            for current in [screened.next_down(), screened, screened.next_up(), limit] {
++                let replay =
++                    cm.competitive_lp(&ctx, plan, &padded, &sizes, current, Some(screened));
++                let fresh = cm.competitive_lp(&ctx, plan, &padded, &sizes, current, None);
++                assert_eq!(
++                    replay.unwrap().map(f64::to_bits),
++                    fresh.unwrap().map(f64::to_bits)
++                );
++            }
+             let actual = job.placed;
+             assert!(window.ready.is_empty());
+             assert!(gate.try_lock().is_ok());

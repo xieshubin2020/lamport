@@ -1,0 +1,25 @@
+2026-12-29T01:48:18Z	fmt	begin	cargo fmt --all --check
+2026-12-29T01:48:19Z	fmt	exit	0
+2026-12-29T01:48:19Z	clippy	begin	cargo clippy --workspace --all-targets --locked -- -D warnings
+2026-12-29T01:49:54Z	clippy	exit	0
+2026-12-29T01:49:54Z	rust	begin	cargo test --workspace --locked
+2026-12-29T01:52:30Z	rust	exit	0
+2026-12-29T01:52:30Z	sync	begin	uv sync --locked --python 3.12
+2026-12-29T01:55:28Z	sync	exit	0
+2026-12-29T01:55:28Z	maturin	begin	uv run --no-sync maturin develop --uv --release
+2026-12-29T01:56:11Z	maturin	exit	0
+2026-12-29T01:56:11Z	versions	begin	uv run --no-sync python -c import\ platform\,\ numpy\,\ scipy\,\ pytest\,\ xdist\;\ print\(platform.python_version\(\)\,\ numpy.__version__\,scipy.__version__\,pytest.__version__\,xdist.__version__\)
+2026-12-29T01:56:12Z	versions	exit	0
+2026-12-29T01:56:12Z	ruff	begin	uv run --no-sync ruff check python tests experiments tools
+2026-12-29T01:56:13Z	ruff	exit	0
+2026-12-29T01:56:13Z	format	begin	uv run --no-sync ruff format --check python tests experiments tools
+2026-12-29T01:56:13Z	format	exit	0
+2026-12-29T01:56:13Z	mypy	begin	uv run --no-sync mypy
+2026-12-29T01:56:19Z	mypy	exit	0
+2026-12-29T01:56:19Z	python	begin	uv run --no-sync pytest -q -n 2
+2026-12-29T02:18:12Z	python	exit	0
+2026-12-29T02:18:12Z	machines	begin	uv run --no-sync lamport check machines/a100x8-nvlink.yaml machines/arc-pro-b60-1.yaml machines/b200x8-nvlink.yaml machines/corsair-1card.yaml machines/corsair-2card-bridged.yaml machines/corsair-4card.yaml machines/fractile-like.yaml machines/furiosa-rngd8.yaml machines/gaudi3x8-roce.yaml machines/gb200-nvl72.yaml machines/gh200.yaml machines/gh200x8-nvlink.yaml machines/groqrack-64.yaml machines/h100-host.yaml machines/h100x8-nvlink.yaml machines/h100x8-pcie.yaml machines/h200x8-nvlink.yaml machines/intel-275hx-fp16-1.yaml machines/l40sx8-pcie.yaml machines/m4-pro-20-bf16.yaml machines/mi300x8-xgmi.yaml machines/mi325x8-xgmi.yaml machines/mi355x8-xgmi.yaml machines/raphael-fp16-1.yaml machines/rebel100x8.yaml machines/rtx-pro-6000-maxq-1.yaml machines/rtx3090-bf16-1.yaml machines/rtx4060-1.yaml machines/rtx4060-laptop-1.yaml machines/rtx4060ti-16g-1.yaml machines/rtx4090x4.yaml machines/rtx5060-laptop-bf16-1.yaml machines/rtx5060ti-16g-1.yaml machines/rtx5070ti-laptop-1.yaml machines/sn40l-16.yaml machines/sn40l-8.yaml machines/t4-fp16-1.yaml machines/tenstorrent-p150x4.yaml machines/tenstorrent-p300x2.yaml machines/tpu-v6e-1.yaml machines/tpu-v6e-8.yaml
+2026-12-29T02:18:13Z	machines	exit	0
+2026-12-29T02:18:13Z	headroom	begin	uv run --no-sync python experiments/headroom/checks.py
+2026-12-29T02:18:13Z	headroom	exit	0
+2026-12-29T02:18:13Z	all	exit	0

@@ -1,0 +1,6 @@
+timestamp_utc	one_minute_load_average	phase
+2026-12-28T06:39:20Z	5.46	before_mac
+2026-12-28T07:40:32Z	35.74	linux_dual
+2026-12-28T07:47:15Z	22.54	linux_dual
+2026-12-28T07:51:49Z	11.78	linux_dual
+2026-12-28T07:53:07Z	9.53	linux_dual

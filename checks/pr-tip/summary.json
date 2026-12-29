@@ -1,0 +1,35 @@
+{
+  "commands": {
+    "all": 0,
+    "clippy": 0,
+    "fmt": 0,
+    "format": 0,
+    "headroom": 0,
+    "machines": 0,
+    "maturin": 0,
+    "mypy": 0,
+    "python": 0,
+    "ruff": 0,
+    "rust": 0,
+    "sync": 0,
+    "versions": 0
+  },
+  "commit": "2397343f43d4df89c96967cc95fb3e60a09e4db1",
+  "machines": 41,
+  "parents": [
+    "50e94ccf6ba452523c80dc192d21edae3c9cb361",
+    "d52254f3934297e2e32be22f6b576d7e222cfcbf"
+  ],
+  "pytest": {
+    "failed": 0,
+    "passed": 2216,
+    "skipped": 24
+  },
+  "rust": {
+    "failed": 0,
+    "ignored": 4,
+    "passed": 152
+  },
+  "source_clean_afterwards": true,
+  "source_tree": "fdadff12e1042ad6920c6417e0cf899b28416531"
+}

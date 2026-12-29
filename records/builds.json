@@ -1,0 +1,55 @@
+{
+  "builds": {
+    "A": {
+      "binary_sha256": "ad4b3b0fd1c751beec78d41b3f249285e9059dd441390bafb08d83f9b16fc187",
+      "cmd": [
+        "cargo",
+        "build",
+        "-p",
+        "lamport-core",
+        "--example",
+        "audit",
+        "--release",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ],
+      "revision": "d5b0a33fa048e9a65e4af54d36eed133132f61e6",
+      "tree": "f23d9b6f1fa39f87f0a2993f5b1722967c18b985"
+    },
+    "B": {
+      "binary_sha256": "4dc027f3b6885cf1a9bb0306228af1e1c5ccfca59a79d6bf4ec04894959e9d03",
+      "cmd": [
+        "cargo",
+        "build",
+        "-p",
+        "lamport-core",
+        "--example",
+        "audit",
+        "--release",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ],
+      "revision": "d52254f3934297e2e32be22f6b576d7e222cfcbf",
+      "tree": "fdadff12e1042ad6920c6417e0cf899b28416531"
+    },
+    "C": {
+      "binary_sha256": "04032bed5c7c513e22e18fb63e420ff01aab860a784fbf40185330b467f8476c",
+      "cmd": [
+        "cargo",
+        "build",
+        "-p",
+        "lamport-core",
+        "--example",
+        "audit",
+        "--release",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ],
+      "revision": "8822a40ce1b8d53202ca8f3f86c530cf21fa8e48",
+      "tree": "4d033f55391ca184285224715d6f7d59903fdd09"
+    }
+  },
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "driver_sha256": "f4e151b022cc8e018512e088a0be09e6fa1c68fbe611479eb0e65b78e0994f77",
+  "rust": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5"
+}

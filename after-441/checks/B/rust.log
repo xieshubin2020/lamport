@@ -1,0 +1,381 @@
+   Compiling cfg-if v1.0.5
+   Compiling libc v0.2.191
+   Compiling memchr v2.8.3
+   Compiling serde_core v1.0.229
+   Compiling nom v7.1.3
+   Compiling libloading v0.8.9
+   Compiling clang-sys v1.9.1
+   Compiling cexpr v0.6.0
+   Compiling zmij v1.0.23
+   Compiling typenum v1.20.1
+   Compiling rand_core v0.10.1
+   Compiling anstyle v1.0.15
+   Compiling log v0.4.35
+   Compiling bindgen v0.72.1
+   Compiling hybrid-array v0.4.15
+   Compiling serde v1.0.229
+   Compiling itoa v1.0.19
+   Compiling serde_json v1.0.154
+   Compiling num-traits v0.2.19
+   Compiling scopeguard v1.2.0
+   Compiling once_cell v1.21.4
+   Compiling simdutf8 v0.1.5
+   Compiling encoding_rs v0.8.44
+   Compiling highs-sys v1.16.0
+   Compiling zerocopy v0.8.66
+   Compiling getrandom v0.4.3
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling errno v0.3.15
+   Compiling bitflags v2.13.2
+   Compiling arraydeque v0.5.1
+   Compiling unicode-width v0.2.3
+   Compiling regex-syntax v0.8.12
+   Compiling const-oid v0.10.3
+   Compiling smallvec v1.16.6
+   Compiling granit-parser v2.2.0
+   Compiling digest v0.11.3
+   Compiling annotate-snippets v0.12.18
+   Compiling rustix v1.1.6
+   Compiling ref-cast v1.0.27
+   Compiling half v2.7.1
+   Compiling encoding_rs_io v0.1.8
+   Compiling cpufeatures v0.3.1
+   Compiling clap_lex v1.1.2
+   Compiling either v1.19.0
+   Compiling base64 v0.23.1
+   Compiling ciborium-io v0.2.2
+   Compiling nohash-hasher v0.2.0
+   Compiling dyn-clone v1.0.20
+   Compiling fastrand v2.5.0
+   Compiling tempfile v3.27.0
+   Compiling schemars v1.2.3
+   Compiling serde-saphyr v2.2.0
+   Compiling ciborium-ll v0.2.2
+   Compiling itertools v0.13.0
+   Compiling clap_builder v4.6.10
+   Compiling thiserror v2.0.21
+   Compiling sha2 v0.11.3
+   Compiling libm v0.2.16
+   Compiling regex-automata v0.4.19
+   Compiling wait-timeout v0.2.1
+   Compiling bit-vec v0.10.2
+   Compiling same-file v1.0.6
+   Compiling quick-error v1.2.3
+   Compiling hex v0.4.3
+   Compiling fnv v1.0.7
+   Compiling cast v0.3.0
+   Compiling criterion-plot v0.8.2
+   Compiling rusty-fork v0.3.1
+   Compiling walkdir v2.5.1
+   Compiling bit-set v0.11.1
+   Compiling regex v1.13.2
+   Compiling alloca v0.4.0
+   Compiling clap v4.6.10
+   Compiling ciborium v0.2.2
+   Compiling rand v0.10.4
+   Compiling tinytemplate v1.2.1
+   Compiling chacha20 v0.10.2
+   Compiling rand_xorshift v0.5.0
+   Compiling page_size v0.6.0
+   Compiling core_detect v1.0.0
+   Compiling oorandom v11.1.5
+   Compiling unarray v0.1.4
+   Compiling anes v0.1.6
+   Compiling criterion v0.8.2
+   Compiling proptest v1.12.0
+   Compiling pyo3-ffi v0.30.1
+   Compiling pyo3 v0.30.1
+   Compiling highs v2.4.0
+   Compiling lamport-core v0.5.0 (<workdir>/gate-B-332297a/crates/lamport-core)
+   Compiling lamport-py v0.5.0 (<workdir>/gate-B-332297a/crates/lamport-py)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 08s
+     Running unittests src/lib.rs (<workdir>/target-B-332297a/debug/build/lamport-core/ecd2493fd927df11/out/lamport_core-ecd2493fd927df11)
+
+running 45 tests
+test calibrate::tests::exact_on_noise_free_data ... ok
+test calibrate::tests::recovers_known_parameters ... ok
+test calibrate::tests::rejects_unsupported_fits ... ok
+test cost::inventory::tests::mamba2_bc_replicates_with_one_group ... ok
+test cost::placement::tests::a_missing_path_can_leave_a_shared_node_busy ... ok
+test calibrate::tests::kit_template_parses_and_yaml_round_trips ... ok
+test cost::placement::tests::a_time_optimal_full_mask_need_not_be_canonical ... ok
+test cost::placement::tests::directed_rounding_encloses_exact_operations ... ok
+test cost::placement::tests::full_count_bound_requires_a_strict_capacity_shortfall ... ok
+test cost::placement::tests::limits_and_solver_errors_are_never_infeasible ... ok
+test cost::placement::tests::losing_the_time_optimum_is_a_solver_error ... ok
+test cost::placement::tests::mask_counts_check_both_sides_and_decline_ties ... ok
+test cost::placement::tests::near_integer_relaxation_keeps_the_existing_rounding_rule ... ok
+test cost::placement::tests::certified_aggregated_lp_never_exceeds_unaggregated_or_milp ... ok
+test cost::placement::tests::rounding_a_small_column_must_not_hide_a_better_mask ... ok
+test cost::placement::tests::snapping_must_not_spend_capacity_slack_to_beat_a_rival ... ok
+test cost::placement::tests::stage_decomposed_placement_matches_monolithic_milp ... ok
+test cost::placement::tests::stage_helpers_preserve_boundaries_and_repeated_stage_costs ... ok
+test cost::search::tests::lookahead_crosses_a_gap_and_returns_the_permit ... ok
+test cost::search::tests::one_helper_can_take_a_later_unsplittable_stage ... ok
+test cost::search::tests::rebalance_does_not_skip_round_on_small_fraction_drop ... ok
+test cost::search::tests::rebalanced_lookahead_replays_pruning_and_full_ties ... ok
+test cost::search::tests::rebalanced_search_does_not_prune_via_even_split_best_first ... ok
+test cost::search::tests::ties_preserve_main_push_order_and_1e9_margin ... ok
+test cost::search::tests::tpot_floor_bounds_every_search ... ok
+test cost::stats::tests::dedup_is_bit_identical ... ok
+test cost::stats::tests::degenerate_max ... ok
+test cost::stats::tests::distinct_is_bit_identical ... ok
+test cost::placement::tests::placement_does_not_depend_on_solver_path ... ok
+test cost::stats::tests::fast_expected_max_matches_naive ... ok
+test cost::stats::tests::ndtr_values ... ok
+test cost::step::tests::busiest_load_and_uniform_step_load_sum_in_main_order ... ok
+test cost::step::tests::capacity_used_sums_weights_and_kv_in_main_order ... ok
+test cost::step::tests::frozen_expert_moments_use_exact_groups_and_fall_back_on_a_miss ... ok
+test graph::tests::a_link_load_holds_the_link_below_it ... ok
+test graph::tests::colocated_instances_join_a_mix ... ok
+test graph::tests::lanes_grow_with_the_machines_in_use ... ok
+test graph::tests::pinned_gate ... ignored, gate measurement; run with --ignored --nocapture
+test graph::tests::pinned_traffic_goes_to_its_target ... ok
+test graph::tests::scaling_gate ... ignored, slow (minutes): cargo test --release -- --ignored scaling_gate
+test graph::tests::small_fleet_exact ... ignored, slow (minutes): cargo test --release -- --ignored small_fleet_exact
+test graph::tests::two_pools_prefill_decode ... ok
+test units::tests::exact_suffixes ... ok
+test units::tests::rejects_guesses ... ok
+test cost::stats::tests::grouped_lanes_match_the_scalar_grid ... ok
+
+test result: ok. 42 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 12.13s
+
+     Running tests/afd.rs (<workdir>/target-B-332297a/debug/build/lamport-core/8c6006ab1a2394a2/out/afd-8c6006ab1a2394a2)
+
+running 2 tests
+test halves_partition_every_layer ... ok
+test halves_store_the_whole_model ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/descriptors.rs (<workdir>/target-B-332297a/debug/build/lamport-core/5aa09084d7c17041/out/descriptors-5aa09084d7c17041)
+
+running 5 tests
+test fp8_block_checkpoints ... ok
+test gpt_oss_leaves_attention_and_embeddings_unconverted ... ok
+test tied_models_have_no_lm_head_descriptor ... ok
+test vision_towers_come_from_the_config ... ok
+test descriptor_units_equal_tp_units_for_every_model ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/engine.rs (<workdir>/target-B-332297a/debug/build/lamport-core/c04a1b9461b59196/out/engine-c04a1b9461b59196)
+
+running 8 tests
+test dense_dp_becomes_replicas ... ok
+test disaggregated_roles ... ok
+test expert_parallel_maps_per_engine ... ok
+test offload_is_the_fullest_stage_outside_hbm ... ok
+test redundant_experts_enable_eplb ... ok
+test every_split_accounts_for_all_devices ... ok
+test refuses_what_engines_cannot_express ... ok
+test uneven_stages_set_the_partition_variable ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/engine_config.rs (<workdir>/target-B-332297a/debug/build/lamport-core/6fe3428214abd40e/out/engine_config-6fe3428214abd40e)
+
+running 3 tests
+test expert_parallel_is_one_instance_per_engine_mapping ... ok
+test replicas_are_separate_engines_with_dp_one ... ok
+test nodes_come_from_the_node_level ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/engine_refusals.rs (<workdir>/target-B-332297a/debug/build/lamport-core/efd3a852d0ff95c9/out/engine_refusals-efd3a852d0ff95c9)
+
+running 5 tests
+test fp8_and_vision_refusals_now_reach_the_search ... ok
+test gpt_oss_world_size_on_vllm ... ok
+test glm4_engine_refusals_and_search ... ok
+test sglang_experts_divide_over_ep ... ok
+test search_for_an_engine_skips_its_refusals ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/explain.rs (<workdir>/target-B-332297a/debug/build/lamport-core/e8ca72f0a5366271/out/explain-e8ca72f0a5366271)
+
+running 3 tests
+test qwen35_27b_tp3_names_kv_heads_with_a_way_out ... ok
+test query_heads_counterfactual_gives_both_sides ... ok
+test sglang_explains_with_its_profile ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/golden.rs (<workdir>/target-B-332297a/debug/build/lamport-core/1a422dcdeec78272/out/golden-1a422dcdeec78272)
+
+running 1 test
+test rust_matches_reference_golden_vectors ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/knobs.rs (<workdir>/target-B-332297a/debug/build/lamport-core/58d928df67075e5c/out/knobs-58d928df67075e5c)
+
+running 4 tests
+test data_parallel_encoder_lifts_the_vision_rules ... ok
+test gemma3_vision_is_fixed_only_by_text_only ... ok
+test codesign_answers_the_design_example ... ok
+test rules_may_read_config_names_directly ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/legality_table.rs (<workdir>/target-B-332297a/debug/build/lamport-core/9bf8e197efdda491/out/legality_table-9bf8e197efdda491)
+
+running 2 tests
+test vllm_planning_matches_the_legality_table ... ok
+test sglang_planning_matches_the_legality_table ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.55s
+
+     Running tests/machines.rs (<workdir>/target-B-332297a/debug/build/lamport-core/e7053014d3c4102a/out/machines-e7053014d3c4102a)
+
+running 10 tests
+test multi_model_tiers_must_exist_and_differ ... ok
+test rejects_custom_tags ... ok
+test rejects_duplicate_keys_and_anchors ... ok
+test rejects_guessed_unit ... ok
+test rejects_oversized_input ... ok
+test rejects_unknown_field ... ok
+test schema_is_up_to_date ... ok
+test tier_order_and_references_are_checked ... ok
+test totals_mismatch_is_an_error ... ok
+test public_machines_are_valid ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/models.rs (<workdir>/target-B-332297a/debug/build/lamport-core/b4acdc1a634c4c46/out/models-b4acdc1a634c4c46)
+
+running 36 tests
+test chunked_layer_types ... ok
+test bloom_affine_norms_include_both_ends ... ok
+test deepseek_v32_matches_checkpoint_elements ... ok
+test deepseek_v3_matches_published_sizes ... ok
+test deepseek_v4_config_parse_and_rejections ... ok
+test deepseek_v4_matches_checkpoint_elements ... ok
+test dense_and_moe_totals_are_exact ... ok
+test gemma4_refuses_unmodelled_options ... ok
+test gemma_matches_checkpoint_elements ... ok
+test gemma_sliding_layers ... ok
+test gemma4_matches_checkpoint_bytes ... ok
+test glm4_options_and_rejections ... ok
+test glm4_matches_checkpoint_elements ... ok
+test granite_counts_the_tied_head_once_and_runs_it_on_every_token ... ok
+test gpt_oss_matches_checkpoint_bytes ... ok
+test kimi_k2_matches_checkpoint_bytes ... ok
+test kimi_linear_matches_checkpoint_bytes ... ok
+test kimi_linear_options_and_rejections ... ok
+test llama_3_2_drafts_match_their_checkpoints ... ok
+test llama_kv_and_attention_flops ... ok
+test moe_gated_defaults_to_true ... ok
+test llama4_matches_checkpoint_elements ... ok
+test nemotron_h_moe_matches_checkpoint_elements ... ok
+test nemotron_h_matches_checkpoint_elements ... ok
+test nemotron_h_relu2_mlp_is_not_gated ... ok
+test nemotron_h_rejects_unmodelled_configs ... ok
+test nemotron_h_state_is_context_independent ... ok
+test qwen2_moe_shared_gate_and_active_weights ... ok
+test olmo2_full_width_qk_norm_and_untied_head ... ok
+test qwen35_text_only_and_options ... ok
+test qwen3_moe_active_params ... ok
+test qwen_original_has_biased_mha_and_two_half_width_branches ... ok
+test rejects_unsupported_and_incomplete_configs ... ok
+test sliding_windows ... ok
+test smollm3_tied_head_and_nope_windows ... ok
+test qwen35_matches_checkpoint_bytes ... ok
+
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/node_limit.rs (<workdir>/target-B-332297a/debug/build/lamport-core/2997e5de003434e3/out/node_limit-2997e5de003434e3)
+
+running 2 tests
+test gemma_on_corsair_answers_at_the_node_limit ... ignored, about 5 minutes: run with --ignored
+test gpt_oss_on_fractile_like_answers_at_the_node_limit ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 13.03s
+
+     Running tests/plan.rs (<workdir>/target-B-332297a/debug/build/lamport-core/df3dd10996818c6f/out/plan-df3dd10996818c6f)
+
+running 2 tests
+test schemas_are_up_to_date ... ok
+test ir_compresses_groups_and_export_matches_capacity ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/profile.rs (<workdir>/target-B-332297a/debug/build/lamport-core/fb61b2b10dac9690/out/profile-fb61b2b10dac9690)
+
+running 4 tests
+test expression_language ... ok
+test refusals_name_rule_module_and_source ... ok
+test broken_profiles_are_rejected_when_they_load ... ok
+test vllm_profile_matches_the_legality_table ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.98s
+
+     Running tests/search.rs (<workdir>/target-B-332297a/debug/build/lamport-core/2ce6744b8bc32e1b/out/search-2ce6744b8bc32e1b)
+
+running 4 tests
+test balance_stages_is_the_exact_min_max_partition ... ok
+test ties_are_within_band_and_do_not_change_the_best ... ok
+test ttft_limited_search_equals_enumeration ... ok
+test uneven_stages_never_lose_and_offload_the_head_stage ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.89s
+
+     Running tests/sglang_profile.rs (<workdir>/target-B-332297a/debug/build/lamport-core/52252f58566e2e89/out/sglang_profile-52252f58566e2e89)
+
+running 8 tests
+test dense_layers_of_moe_models_shard_over_the_whole_ep_group ... ok
+test every_embedded_profile_loads ... ok
+test gemma4_attention_is_on_the_full_tp_group ... ok
+test knobs_follow_what_sglang_supports ... ok
+test multimodal_flag_for_gemma3_and_llama4 ... ok
+test qwen3_5_vision_mlp_is_on_attention_tp ... ok
+test qwen3_next_shared_expert_shards_with_the_moe ... ok
+test broken_overrides_are_rejected_when_they_load ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/stages.rs (<workdir>/target-B-332297a/debug/build/lamport-core/3cbc790e816cc284/out/stages-3cbc790e816cc284)
+
+running 2 tests
+test uneven_search_is_never_worse_than_even ... ok
+test exact_stages_equal_brute_force ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.40s
+
+     Running tests/tp_legality.rs (<workdir>/target-B-332297a/debug/build/lamport-core/bcee646fd3d3ffeb/out/tp_legality-bcee646fd3d3ffeb)
+
+running 3 tests
+test known_refusals ... ok
+test legal_splits_stay ... ok
+test every_candidate_splits_every_unit_whole ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/workload.rs (<workdir>/target-B-332297a/debug/build/lamport-core/62e65d0a1890976e/out/workload-62e65d0a1890976e)
+
+running 9 tests
+test fixed_lengths_give_prompt_plus_half_output ... ok
+test kv_reserve_moments_are_exact ... ok
+test kv_sum_quantile_bounds ... ok
+test long_outputs_dominate_the_batch ... ok
+test lognormal_output_is_length_biased ... ok
+test popularity_sums_to_top_k_and_caps_at_one ... ok
+test prefix_caches_are_checked ... ok
+test parsing_is_strict ... ok
+test price_files_are_strict ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<workdir>/target-B-332297a/debug/build/lamport-py/89e11f648c79f004/out/_core-89e11f648c79f004)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests lamport_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

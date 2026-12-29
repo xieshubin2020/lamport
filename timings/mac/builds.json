@@ -1,0 +1,105 @@
+{
+  "builds": {
+    "A": {
+      "binaries": {
+        "search": {
+          "sha256": "9727ecb3cd2cdc38c701b92169ebc7dfe6d4f3a079277db29f8661ff257c64eb"
+        },
+        "step": {
+          "sha256": "54bed6b9ec3ce850d6e4eb76d35f3574a9df2d26ff237e6f9ba53d9cb6580366"
+        }
+      },
+      "changed": [],
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--no-run",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ]
+    },
+    "B": {
+      "binaries": {
+        "search": {
+          "sha256": "748aacb67f0f03ebb557171731aa43a1f3b8d39a7ca943c67899537fa204ce7e"
+        },
+        "step": {
+          "sha256": "4801126b8af5da66840f18efc0d77c277663c12ef9e161cb36fb0202d0b7985f"
+        }
+      },
+      "changed": [
+        "crates/lamport-core/src/cost/placement.rs",
+        "crates/lamport-core/src/cost/stats.rs"
+      ],
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--no-run",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ]
+    },
+    "C": {
+      "binaries": {
+        "search": {
+          "sha256": "bed7c705e453c6926d4658d30ce77b22d906d23ff4590b8a196a9f36fa4bb739"
+        },
+        "step": {
+          "sha256": "411ee6947d41c88fc90916f2de0f554b8bee410453c51e086a24d7cd2b0cacc0"
+        }
+      },
+      "changed": [
+        "crates/lamport-core/src/cost/placement.rs",
+        "crates/lamport-core/src/cost/search.rs",
+        "crates/lamport-core/src/cost/stats.rs"
+      ],
+      "command": [
+        "cargo",
+        "bench",
+        "-p",
+        "lamport-core",
+        "--no-run",
+        "--locked",
+        "--message-format=json-render-diagnostics"
+      ]
+    }
+  },
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "cmake": "cmake version 4.4.2",
+  "cpu": "machdep.cpu.brand_string: Apple M4 Pro\nhw.activecpu: 12\nhw.memsize: 25769803776\nhw.perflevel0.logicalcpu: 8\nhw.perflevel1.logicalcpu: 4",
+  "environment": {
+    "CARGO_BUILD_JOBS": "1",
+    "CMAKE_BUILD_PARALLEL_LEVEL": "1",
+    "RUSTFLAGS": null,
+    "RUSTUP_TOOLCHAIN": "1.100.0"
+  },
+  "finish_utc": "2026-12-28T07:11:40Z",
+  "mac": "ProductName:\t\tmacOS\nProductVersion:\t\t27.3\nBuildVersion:\t\t26C62",
+  "manifest_sha256": {
+    "A": "54523ead0677c47d92a01427bc01115be53895b017519849eabc3ff4248a0c57",
+    "B": "e794efacbb1a00fe133c820ed65f1996ca887c1864f820023d6e5de77c34c940",
+    "C": "e32a78293af0c7de19d1b05fd40c1105c05382f709ec2c81009712e58adc0811"
+  },
+  "niceness": 19,
+  "order": "ABCBCACABBACACBCBA",
+  "refs": {
+    "A": {
+      "revision": "d5b0a33fa048e9a65e4af54d36eed133132f61e6",
+      "tree": "f23d9b6f1fa39f87f0a2993f5b1722967c18b985"
+    },
+    "B": {
+      "revision": "d52254f3934297e2e32be22f6b576d7e222cfcbf",
+      "tree": "fdadff12e1042ad6920c6417e0cf899b28416531"
+    },
+    "C": {
+      "revision": "8822a40ce1b8d53202ca8f3f86c530cf21fa8e48",
+      "tree": "4d033f55391ca184285224715d6f7d59903fdd09"
+    }
+  },
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5",
+  "start_utc": "2026-12-28T06:40:08Z"
+}

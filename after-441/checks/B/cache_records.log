@@ -1,0 +1,866 @@
+[
+  {
+    "bytes": 6409,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "h100x8-nvlink",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "37145371adb99bbfb13502c1fb7d51a6846f584e45646b801a6086b625fbcd1c"
+  },
+  {
+    "bytes": 6421,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "h100x8-nvlink",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "cd14be73eacffa73aba18396b06eafe0aa0440ed8aefa2843a4682695155a14a"
+  },
+  {
+    "bytes": 6408,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "h100x8-nvlink",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "7c12173bb570ca50991875f563d4cb0b3c8e5d936528140f54b4273c60197b15"
+  },
+  {
+    "bytes": 6420,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "h100x8-nvlink",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "81672ff0b729811016f98ec78b87677388c15b78eb956de64e5db566553169d9"
+  },
+  {
+    "bytes": 7587,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "11895c22871f4725958a51a2066ed6efcf79480bb04afeda1a477a2d14219653"
+  },
+  {
+    "bytes": 7599,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "1657e8808ddcf6a2974b00fd6aea1ff0474c455714d6cb35b0dcea7562f12e4c"
+  },
+  {
+    "bytes": 8709,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "224dc64ae6d7faae28783720706f1ee26823ec939244b1d69f46d41ef7a2a955"
+  },
+  {
+    "bytes": 8721,
+    "calls": 3,
+    "case": [
+      "llama-3.1-8b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "9aaf38f6e24758a82ae14c74898a5f95ba997fbb774e2ea2793ac553d1257374"
+  },
+  {
+    "bytes": 53993,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "47583525af848434842773c7fd5b6160d7fb04af53c7528ed1d5b782bd5e9fb8"
+  },
+  {
+    "bytes": 54005,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "534a9f0601ad46659a735b4a732e48f9c1eb900bbc4c64f033e77eec62c29a5a"
+  },
+  {
+    "bytes": 39632,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "2189cbbb0d5e85b067d431f14ad9000c01ebcf7b2a3b7ae54431dfab15cc1169"
+  },
+  {
+    "bytes": 39644,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "def8082446d53cb090415db23b49b0edd0400fcf0fd175d953f9d3a5532d286d"
+  },
+  {
+    "bytes": 39341,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "3727a8f9c119d646bde89f2981850c49f7c4fb2bcbbfb9c66a8e976c15b33e47"
+  },
+  {
+    "bytes": 39353,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "c8c2e85eedb0bb1adbeb0c9ab7fdf14836f5437edb4ab45886280aa50739660b"
+  },
+  {
+    "bytes": 39339,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "fae9cef6fb7c097ed360f2b38ae6fdf0d692e9e0c1e9cd692cebd7800fcd2e08"
+  },
+  {
+    "bytes": 39351,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "9598e9bb30a48cf9b3c4ea190804f40920394f39881738512d7eea30ded7bc23"
+  },
+  {
+    "bytes": 10834,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "7af83684d57525b65fb5beb9e35dfa6258cef94bc870dc7970705074c6092086"
+  },
+  {
+    "bytes": 10846,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "423075a5b7b25da5acbb99629f458ad43e1086506e589ec8100e39188f2f3df5"
+  },
+  {
+    "bytes": 10829,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "6e180556390b547f84765d693de454beefd64aa931787ae645821977c8a96c34"
+  },
+  {
+    "bytes": 10842,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "230eda9a9aafcc6c9cff2e8bdb28324e020bb5e81a7c5abc6d9685aafe7d83a5"
+  },
+  {
+    "bytes": 9085,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "72229e00afc59296e2984fcedcf444d2d3506622f3068ac5631ab74052e6b6ea"
+  },
+  {
+    "bytes": 9098,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "2bb9008b4c128f743b89e8a1ccb96e7472ed435e529ecc6185af36ead58570b6"
+  },
+  {
+    "bytes": 11561,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "811dff33fd3366a0cfa70a739551b1d690e51cc4a3f8ab0affa3c4a9d448c25f"
+  },
+  {
+    "bytes": 11573,
+    "calls": 3,
+    "case": [
+      "qwen3-30b-a3b",
+      "sn40l-8",
+      8,
+      "engine"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "23354d00010565d87ffdc2cd48706330e773b23b4086f3d601f5009410040e0c"
+  },
+  {
+    "bytes": 17895,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "973b226034077139718873dbba0ac3e520a463753747737a6da1abd4a1f7a9cd"
+  },
+  {
+    "bytes": 17907,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "3d290456ecfa54f3e8cfe317de9f2dd6301cfef3fef011d67f920b1891e63177"
+  },
+  {
+    "bytes": 19483,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "7b569b973d0bcf99f3c683797d094e9652277f9a7d9e545c040dd4106ddb1fbe"
+  },
+  {
+    "bytes": 19495,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "sn40l-16",
+      16,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "c73d4cce2af4bb0966c5c1b8598fb59c4fbe0d8c1ec66a3b4c414c78ddb6a00c"
+  },
+  {
+    "bytes": 15175,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "3eb3d60432fe945bb70d93f49b12dc07e9f4b3c8d5ee568ae7d102deae7b21bf"
+  },
+  {
+    "bytes": 15187,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "46c46d2fb2fa78334add58af8366dff2e9d92c55675d7810014a9fad33d07d2c"
+  },
+  {
+    "bytes": 15306,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": false,
+    "sha256": "b2d0c812f9c01ccc0621434139f1cb09a9d9194cd5864aeda0c2838818e8c31d"
+  },
+  {
+    "bytes": 15318,
+    "calls": 3,
+    "case": [
+      "kimi-k2",
+      "h100x8-nvlink",
+      8,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "plan",
+    "rebalanced": true,
+    "sha256": "6baa144b742fa3eccbbe9fb8427d6de215b4d0730981729d4a29e1d6bbcc6654"
+  },
+  {
+    "bytes": 4,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "rtx4060-1",
+      1,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "none",
+    "rebalanced": false,
+    "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+    "bytes": 4,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "rtx4060-1",
+      1,
+      "hal"
+    ],
+    "contexts": [
+      512.0,
+      2048.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "none",
+    "rebalanced": true,
+    "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+    "bytes": 4,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "rtx4060-1",
+      1,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "none",
+    "rebalanced": false,
+    "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  },
+  {
+    "bytes": 4,
+    "calls": 3,
+    "case": [
+      "llama-3.1-405b",
+      "rtx4060-1",
+      1,
+      "hal"
+    ],
+    "contexts": [
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0,
+      4096.0
+    ],
+    "entries": [
+      1,
+      0
+    ],
+    "outcome": "none",
+    "rebalanced": true,
+    "sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  }
+]

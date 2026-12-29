@@ -1,0 +1,39 @@
+{
+  "cache_diagnostic_attempt_exits": [
+    0
+  ],
+  "commands": {
+    "all": 0,
+    "cache_records": 0,
+    "clippy": 0,
+    "fmt": 0,
+    "format": 0,
+    "headroom": 0,
+    "machines": 0,
+    "maturin": 0,
+    "mypy": 0,
+    "plan_cache": 0,
+    "python": 0,
+    "ruff": 0,
+    "rust": 0,
+    "sync": 0,
+    "versions": 0
+  },
+  "commit": "332297ae82a11eb10b1499893ad4f6b5b676a628",
+  "machines": 44,
+  "parents": [
+    "7d3870ef32098611a9cc2a27f89e41e381eff58e"
+  ],
+  "pytest": {
+    "failed": 0,
+    "passed": 2335,
+    "skipped": 24
+  },
+  "rust": {
+    "failed": 0,
+    "ignored": 4,
+    "passed": 151
+  },
+  "source_clean_afterwards": true,
+  "source_tree": "f43954b8e39051b4686b932fe7c064702ee1864e"
+}

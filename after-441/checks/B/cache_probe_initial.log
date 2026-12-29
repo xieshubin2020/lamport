@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<project>/release-evidence/scripts/cache_check.py", line 79, in <module>
+    main()
+  File "<project>/release-evidence/scripts/cache_check.py", line 74, in main
+    raise ValueError("Expected both types of outcome")
+ValueError: Expected both types of outcome

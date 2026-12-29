@@ -1,0 +1,39 @@
+--- a/crates/lamport-core/src/cost/placement.rs
++++ b/crates/lamport-core/src/cost/placement.rs
+@@ -2677,6 +2677,15 @@
+         dual: &timed.row_dual,
+         limit,
+     };
++    if !outside.is_empty() && time_bound.excludes_omitted(groups, floors, pair) {
++        let mut rival = held.clone();
++        rival.add_row(1.0.., &outside);
++        match solve_exact(&rival.problem(true), false, None) {
++            Ok(None) => eprintln!("omitted-infeasible"),
++            Ok(Some(v)) => eprintln!("omitted-feasible {limit} {}", v.fun),
++            Err(e) => eprintln!("omitted-error {e:?}"),
++        }
++    }
+     if !outside.is_empty() && !time_bound.excludes_omitted(groups, floors, pair) {
+         let mut rival = held.clone();
+         rival.add_row(1.0.., &outside);
+@@ -2703,6 +2712,20 @@
+         let cut = |v: f64| v.floor().clamp(0.0, m.hi[b] - 1.0);
+         let k = cut(lp.x[b]);
+         let probe = if time_bound.excludes_lower_half(&groups[0], a, k) {
++            let mut left = held.clone();
++            left.hi[b] = k;
++            match solve_exact(&left.problem(true), false, None) {
++                Ok(None) => eprintln!("lower-infeasible"),
++                Ok(Some(v)) => eprintln!("lower-feasible {limit} {}", v.fun),
++                Err(e) => eprintln!("lower-error {e:?}"),
++            }
++            if outside.iter().any(|&(j, _)| lp.x[j] > 0.0) {
++                match solve_exact(&held.problem(true), false, None) {
++                    Ok(Some(v)) if cut(v.x[b])==k => eprintln!("cut-same"),
++                    Ok(Some(v)) => eprintln!("cut-diff {k} {} {}", cut(v.x[b]), v.x[b]),
++                    _=>eprintln!("cut-unknown"),
++                }
++            }
+             split_count(&held, a, b, limit, k, true).ok().flatten()
+         } else {
+             None

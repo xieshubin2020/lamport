@@ -1,0 +1,59 @@
+Check A: SN40L-16, Llama-3.1-8B, batch 1, reference ~1,100 tok/s (+-15%)
+  default (uncalibrated)           tp=16 pp=1     884 tok/s (-20%) pass=False host=0.51ms sync=0.32ms
+  no host overhead                 tp=16 pp=1    1597 tok/s (+45%) pass=False host=0.00ms sync=0.32ms
+  no host or per-layer overhead    tp=16 pp=1    1597 tok/s (+45%) pass=False host=0.00ms sync=0.32ms
+Check B: Corsair, Llama-3-70B (MXINT4 weights, FP8 KV), reference ~2 ms/token
+    1 cards tp=  8 pp= 1 tpot=  89.14ms sync=0.16ms sram=5% {'read:lpddr_bus': 80}
+    2 cards tp= 16 pp= 1 tpot=  47.45ms sync=3.73ms sram=10% {'read:lpddr_bus': 80}
+    4 cards tp= 32 pp= 1 tpot=  28.16ms sync=7.08ms sram=19% {'read:lpddr_bus': 80}
+    8 cards tp= 64 pp= 1 tpot=  23.51ms sync=13.75ms sram=36% {'read:lpddr_bus': 80}
+   16 cards tp= 32 pp= 4 tpot=  16.14ms sync=7.08ms sram=75% {'read:lpddr_bus': 80}
+   32 cards tp= 32 pp= 8 tpot=  11.52ms sync=7.08ms sram=100% {'compute': 80}
+   64 cards tp= 32 pp=16 tpot=  15.54ms sync=7.08ms sram=100% {'compute': 80}
+  verdict: cannot be checked: the claim does not state the card count; the model does not reach it at <= 64 cards
+Check E: machine totals and validation: pass=True
+  a100x8-nvlink            pass=True weakest source=assumed
+  arc-pro-b60-1            pass=True weakest source=assumed
+  b200x8-nvlink            pass=True weakest source=assumed
+  corsair-1card            pass=True weakest source=assumed
+  corsair-2card-bridged    pass=True weakest source=assumed
+  corsair-4card            pass=True weakest source=assumed
+  fractile-like            pass=True weakest source=assumed
+  furiosa-rngd8            pass=True weakest source=assumed
+  gaudi3x8-roce            pass=True weakest source=assumed
+  gb200-nvl72              pass=True weakest source=assumed
+  gh200                    pass=True weakest source=vendor_doc
+  gh200x8-nvlink           pass=True weakest source=vendor_doc
+  groqrack-64              pass=True weakest source=assumed
+  h100-host                pass=True weakest source=assumed
+  h100x8-nvlink            pass=True weakest source=assumed
+  h100x8-pcie              pass=True weakest source=assumed
+  h200x8-nvlink            pass=True weakest source=assumed
+  intel-275hx-fp16-1       pass=True weakest source=measured
+  iris-xe-96-fp16-1        pass=True weakest source=measured
+  l40sx8-pcie              pass=True weakest source=assumed
+  m4-pro-20-bf16           pass=True weakest source=measured
+  mi300x8-xgmi             pass=True weakest source=assumed
+  mi325x8-xgmi             pass=True weakest source=assumed
+  mi355x8-xgmi             pass=True weakest source=assumed
+  raphael-fp16-1           pass=True weakest source=measured
+  rebel100x8               pass=True weakest source=assumed
+  rtx-pro-6000-maxq-1      pass=True weakest source=assumed
+  rtx-pro-6000-maxq-x2-pcie pass=True weakest source=assumed
+  rtx3090-bf16-1           pass=True weakest source=vendor_doc
+  rtx4060-1                pass=True weakest source=assumed
+  rtx4060-laptop-1         pass=True weakest source=assumed
+  rtx4060ti-16g-1          pass=True weakest source=assumed
+  rtx4090x4                pass=True weakest source=assumed
+  rtx5060-laptop-bf16-1    pass=True weakest source=measured
+  rtx5060ti-16g-1          pass=True weakest source=assumed
+  rtx5070ti-laptop-1       pass=True weakest source=assumed
+  sn40l-16                 pass=True weakest source=assumed
+  sn40l-8                  pass=True weakest source=assumed
+  t4-fp16-1                pass=True weakest source=vendor_doc
+  tenstorrent-p150x4       pass=True weakest source=vendor_claim
+  tenstorrent-p300x2       pass=True weakest source=assumed
+  tpu-v6e-1                pass=True weakest source=assumed
+  tpu-v6e-8                pass=True weakest source=assumed
+  trn2-48xlarge            pass=True weakest source=assumed
+written results/headroom/checks.json

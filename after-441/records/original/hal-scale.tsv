@@ -1,0 +1,4 @@
+ordinal	request	model	machine	nodes	weights	mode	stages	batch	context	pp_limit	tie_band	prune	ttft_limit_s	outcome	candidates	placed	pruned	ties	sha256_A	sha256_B
+1	hal-scale-dense-h100	llama-3.1-405b	h100x8-nvlink	8	bf16	hal	rebalance	64	4096	0	0.1	1	0	plan	64	5	59	4	01b54444229c43069cf7e83a27c2328baf0041a03a8722fe1b9f560c8baa2366	01b54444229c43069cf7e83a27c2328baf0041a03a8722fe1b9f560c8baa2366
+2	hal-scale-dense-sn40l	llama-3.1-405b	sn40l-16	4	bf16	hal	rebalance	64	4096	0	0.1	1	0	plan	64	7	57	2	d4745c48ba8ad4872f85830fe84635d35ad6cfdc01effc454d832983c40437cc	d4745c48ba8ad4872f85830fe84635d35ad6cfdc01effc454d832983c40437cc
+3	hal-scale-moe-h100	kimi-k2	h100x8-nvlink	128	fp8	hal	rebalance	256	4096	0	0.1	1	0	plan	204	3	201	2	f12a1d7eed9b785e37086e6778ea60e6a10f48dd99e432b988a7c120d3ecf5a3	f12a1d7eed9b785e37086e6778ea60e6a10f48dd99e432b988a7c120d3ecf5a3

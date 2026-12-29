@@ -1,0 +1,31 @@
+{
+  "base_revision": "d52254f3934297e2e32be22f6b576d7e222cfcbf",
+  "base_tree": "fdadff12e1042ad6920c6417e0cf899b28416531",
+  "binary_sha256": "9ca1ff638eac1d9991d968b82e05e4277efe3c080164a2a19cb025fc44eaacd2",
+  "build": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "lamport-core",
+    "--example",
+    "audit"
+  ],
+  "cargo": "cargo 1.100.0 (3acc79c0c 2026-11-05)",
+  "counts": {
+    "cut-same": 480,
+    "lower-infeasible": 757,
+    "omitted-infeasible": 8062
+  },
+  "diagnostic_files_sha256": {
+    "audit.rs": "f4e151b022cc8e018512e088a0be09e6fa1c68fbe611479eb0e65b78e0994f77",
+    "shadow.patch": "5070bea7b91630fc1d5170b03db23179bf673f6e8453e03161420034bc03ed4a"
+  },
+  "events_sha256": "20588ed8f1ad8905b4beab901436a26f6608cf62661943425af29f8b32016b81",
+  "exit": 0,
+  "input_sha256": "b552f9c087ab5d8a5ede12806d092863daab3d7cad2d88e3be8ce1e830f4707d",
+  "output_sha256": "6cb9244fbba1769d244f34cd70f3be82953520d1c2a7c9272ebd9e6d5b47f13f",
+  "rows": 5548,
+  "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)\nbinary: rustc\ncommit-hash: 0ef1bc386059596dada8fb65b50425aab2ea637a\ncommit-date: 2026-11-09\nhost: aarch64-apple-darwin\nrelease: 1.100.0\nLLVM version: 23.1.5"
+}
